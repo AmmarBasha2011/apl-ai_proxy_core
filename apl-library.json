@@ -1,0 +1,20 @@
+{
+  "name": "ai_proxy_core",
+  "package": "ai-proxy-core",
+  "version": "1.0.0",
+  "title": "مكتبة ai_proxy_core للغة APL",
+  "description": "مكتبة ai_proxy_core للغة APL. كلمات عربية للغة APL تلف حزمة ai_proxy_core.",
+  "entry": "ai_proxy_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ai-proxy-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ai_proxy_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ai_proxy_core"
+}
