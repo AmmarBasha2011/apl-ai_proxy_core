@@ -1,3 +1,5 @@
+Last updated: 2026-12-27
+
 # مكتبة ai_proxy_core للغة APL
 
 مكتبة ai_proxy_core للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ai_proxy_core`.
